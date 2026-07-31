@@ -26,7 +26,7 @@ function ScrollToTop() {
   return null;
 }
 
-export default function App() {
+function App() {
   return (
     <HashRouter>
       <ScrollToTop />
@@ -58,6 +58,6 @@ export default function App() {
     </HashRouter>
   );
 }
+
+export default App;
 ```
-
-
